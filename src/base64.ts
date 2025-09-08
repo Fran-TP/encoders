@@ -34,9 +34,3 @@ export const decodeBase64 = (input: string) => {
 		.map(n => String.fromCharCode(n))
 		.join('')
 }
-
-const input = 'Fran'
-const encode = encodeBase64(input)
-const decode = decodeBase64(encode)
-
-console.log({ encode, decode })
